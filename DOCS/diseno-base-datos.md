@@ -365,7 +365,11 @@ Estos índices ayudarán a mejorar el rendimiento de las consultas a medida que 
 
 A continuación se presentan ejemplos de documentos JSON para cada una de las tres colecciones.
 
-Los identificadores utilizados son ficticios y se mantienen coherentes entre las diferentes colecciones para representar correctamente las relaciones. En MongoDB estos identificadores serán almacenados como ObjectId.
+
+Los identificadores utilizados son ficticios y se mantienen coherentes entre las diferentes colecciones para representar correctamente las relaciones.
+
+En los ejemplos JSON, los campos _id, usuarioId y categoriaId se representan mediante cadenas de texto de 24 caracteres hexadecimales. Al implementar los modelos con Mongoose, estos campos se definirán como ObjectId. De esta manera, se mantiene la coherencia entre los ejemplos JSON y el modelo de datos propuesto.
+
 
 ## 5.1 Colección: usuarios
 
