@@ -360,14 +360,16 @@ Permite ordenar y buscar solicitudes por fecha.
 
 Estos índices ayudarán a mejorar el rendimiento de las consultas a medida que aumente la cantidad de usuarios y solicitudes.
 
-5. Documentos de ejemplo
+
+# 5. Documentos de ejemplo
 
 A continuación se presentan ejemplos de documentos JSON para cada una de las tres colecciones.
 
-Los identificadores utilizados son ficticios y se mantienen coherentes entre las diferentes colecciones para representar correctamente las relaciones.
+Los identificadores utilizados son ficticios y se mantienen coherentes entre las diferentes colecciones para representar correctamente las relaciones. En MongoDB estos identificadores serán almacenados como ObjectId.
 
-5.1 Colección: usuarios
+## 5.1 Colección: usuarios
 
+```json
 [
   {
     "_id": "650000000000000000000001",
@@ -400,9 +402,11 @@ Los identificadores utilizados son ficticios y se mantienen coherentes entre las
     "createdAt": "2026-12-01T09:00:00.000Z"
   }
 ]
+```
 
-5.2 Colección: categorias
+## 5.2 Colección: categorias
 
+```json
 [
   {
     "_id": "660000000000000000000001",
@@ -423,9 +427,11 @@ Los identificadores utilizados son ficticios y se mantienen coherentes entre las
     "activa": true
   }
 ]
+```
 
-5.3 Colección: solicitudes
+## 5.3 Colección: solicitudes
 
+```json
 [
   {
     "_id": "670000000000000000000001",
@@ -497,6 +503,7 @@ Los identificadores utilizados son ficticios y se mantienen coherentes entre las
     "createdAt": "2026-12-08T11:00:00.000Z"
   }
 ]
+```
 
 Conclusión general
 
